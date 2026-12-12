@@ -1,0 +1,10 @@
+project_id = "imagevault"
+[functions.cloudflare-oauth-start]
+verify_jwt = false
+[functions.cloudflare-oauth-callback]
+verify_jwt = false
+[functions.cloudflare-oauth-accounts]
+verify_jwt = false
+[functions.cloudflare-disconnect]
+verify_jwt = false
+
